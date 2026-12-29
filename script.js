@@ -122,4 +122,17 @@ document.addEventListener("DOMContentLoaded", () => {
       window.location.href = mailtoUrl;
     });
   }
+
+  // Hide mobile sticky CTA bar when contact section is visible
+  const mobileCtaBar = document.getElementById("mobileCtaBar");
+  const contactSection = document.getElementById("contact");
+  if (mobileCtaBar && contactSection && "IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        mobileCtaBar.classList.toggle("hidden", entry.isIntersecting);
+      },
+      { threshold: 0.15 }
+    );
+    observer.observe(contactSection);
+  }
 });
