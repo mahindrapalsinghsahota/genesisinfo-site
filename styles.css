@@ -199,6 +199,27 @@ p {
   background: var(--navy-soft);
 }
 
+.btn-navy {
+  background: var(--navy);
+  color: #FFFFFF;
+  box-shadow: 0 8px 18px rgba(11, 31, 68, 0.16);
+}
+
+.btn-navy:hover {
+  background: var(--navy-light);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(11, 31, 68, 0.24);
+}
+
+.btn-arrow {
+  display: inline-block;
+  transition: transform var(--transition);
+}
+
+.btn:hover .btn-arrow {
+  transform: translateX(4px);
+}
+
 .btn-accent-white {
   background: #FFFFFF;
   color: var(--navy);
@@ -768,6 +789,24 @@ p {
   top: 0;
   font-weight: 800;
   color: var(--orange);
+}
+
+.package-btn {
+  width: 100%;
+  padding: 0.95rem 1.5rem;
+  font-size: 0.96rem;
+  letter-spacing: 0.01em;
+  border-radius: 12px;
+}
+
+.package-featured .package-btn {
+  background: linear-gradient(135deg, #F26522 0%, #DF5212 100%);
+  box-shadow: 0 10px 24px rgba(242, 101, 34, 0.34);
+}
+
+.package-featured .package-btn:hover {
+  background: linear-gradient(135deg, #FF702D 0%, #D44A0D 100%);
+  box-shadow: 0 14px 28px rgba(242, 101, 34, 0.42);
 }
 
 /* ---------- FAQ Section ---------- */
